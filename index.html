@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="OrderBlock Lab — پروژه توسعه اندیکاتور اختصاصی MetaTrader 5، ساختار بازار و ابزارهای معاملاتی.">
+<title>OrderBlock Lab | مرکز پروژه</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#0b1020;--panel:#121a2d;--panel2:#172238;--line:#273650;--text:#eef3ff;--muted:#9aabc4;--gold:#e4b85e;--cyan:#62d5d0;--green:#73d6a0;--red:#f18a8a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#1b2a46 0,transparent 36%),var(--bg);color:var(--text);font-family:Vazirmatn, sans-serif;line-height:1.8}
+a{color:var(--cyan);text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:28px 22px 70px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0 30px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:13px}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(145deg,#f1d18b,#b47b28);display:grid;place-items:center;color:#111827;font-weight:900;font-size:22px;box-shadow:0 8px 30px #dcae4a33}
+.brand h1{font-size:20px;margin:0}.brand small{color:var(--muted);font-size:12px}
+.badge{border:1px solid #416c63;background:#15352f;color:#9be2bd;border-radius:999px;padding:5px 13px;font-size:12px}
+.hero{padding:48px 0 30px;display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+.eyebrow{color:var(--gold);font-size:13px;font-weight:700;letter-spacing:.3px}.hero h2{font-size:clamp(30px,5vw,48px);line-height:1.35;margin:10px 0 14px}.hero p{color:var(--muted);max-width:660px;margin:0 0 20px}
+.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-block;padding:10px 17px;border-radius:10px;background:var(--gold);color:#171717;font-weight:800}.btn.alt{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+.chart{background:linear-gradient(145deg,#17243a,#0d1526);border:1px solid #30415d;border-radius:18px;padding:15px;box-shadow:0 20px 60px #0005}.chart svg{width:100%;height:auto;display:block}.chart-note{font-size:11px;color:var(--muted);text-align:center;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:18px 0 28px}.stat,.card{background:linear-gradient(145deg,var(--panel),#10182a);border:1px solid var(--line);border-radius:15px;padding:17px}.stat b{display:block;font-size:25px;color:var(--gold)}.stat span{font-size:12px;color:var(--muted)}
+section{margin-top:30px}h3{font-size:21px;margin:0 0 14px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card h4{margin:0 0 6px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:13px}.tag{display:inline-block;font-size:10px;color:#e8c77e;border:1px solid #725c32;border-radius:20px;padding:2px 9px;margin-bottom:9px}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.feature{padding:13px;background:var(--panel);border:1px solid var(--line);border-radius:12px}.feature strong{display:block;font-size:14px}.feature small{color:var(--muted);font-size:11px}
+.progress{height:9px;background:#26344b;border-radius:20px;overflow:hidden;margin:12px 0}.progress i{display:block;width:18%;height:100%;background:linear-gradient(90deg,var(--gold),var(--cyan));border-radius:20px}
+.notice{border-right:3px solid var(--gold);background:#29251677;padding:14px 17px;border-radius:8px;color:#d9cba9;font-size:13px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:1fr 1fr}.features{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.wrap{padding:17px 14px 45px}.hero{padding-top:32px}.grid{gap:9px}.stat{padding:12px}.cards{grid-template-columns:1fr}.badge{font-size:10px}}
+</style></head>
+<body><div class="wrap">
+<header><div class="brand"><div class="logo">OB</div><div><h1>OrderBlock Lab</h1><small>MetaTrader 5 · MQL5 · Trading Tools</small></div></div><span class="badge">مخزن خصوصی · در حال توسعه</span></header>
+<div class="hero"><div><div class="eyebrow">PROJECT CONTROL CENTER / 2026</div><h2>آزمایشگاه ابزارهای معاملاتی و ساختار بازار</h2><p>هدف این پروژه، یکپارچه‌سازی دو نسل از اندیکاتور اختصاصی در یک ابزار منسجم، ماژولار و قابل توسعه برای MetaTrader 5 است؛ با حفظ منطق معاملاتی و قابلیت‌های کاربردی هر دو نسخه.</p><div class="actions"><a class="btn" href="https://github.com/bahadran-fullstack/OrderBlock-Lab">مشاهده مخزن GitHub</a><a class="btn alt" href="project-memory/PROJECT_STATUS.md">برگه پیشرفت پروژه</a></div></div>
+<div class="chart"><svg viewBox="0 0 520 280" role="img" aria-label="طرح شماتیک ساختار بازار، شکست و محدوده فیبوناچی"><defs><pattern id="g" width="40" height="35" patternUnits="userSpaceOnUse"><path d="M40 0H0V35" fill="none" stroke="#33445e" stroke-width="1"/></pattern></defs><rect width="520" height="280" rx="12" fill="url(#g)"/><g stroke-width="2" fill="none"><path d="M25 214 L75 185 L110 202 L157 132 L192 155 L239 86 L278 111 L323 58 L358 94 L407 42 L455 72 L495 25" stroke="#69d6b1"/><path d="M157 132 L239 86 L323 58 L407 42" stroke="#e6bb62" stroke-dasharray="6 5"/><path d="M25 238H495" stroke="#71839e" stroke-dasharray="3 5"/></g><g fill="#e6bb62" font-family="sans-serif" font-size="12"><text x="30" y="24">MARKET STRUCTURE / SCHEMATIC</text><text x="415" y="119">BOS</text></g><rect x="270" y="125" width="145" height="42" rx="5" fill="#d8ae5422" stroke="#d8ae54"/><path d="M270 146H415" stroke="#d8ae54" stroke-dasharray="4 4"/><g fill="#9aabc4" font-size="10"><text x="282" y="151">FIBONACCI RETRACEMENT</text><text x="25" y="260">Illustrative diagram — not a live MT5 screenshot</text></g></svg><div class="chart-note">نمای شماتیک برای معرفی مفاهیم؛ تصویر واقعی نمودار پس از دریافت فایل‌ها اضافه می‌شود.</div></div></div>
+<div class="grid"><div class="stat"><b>2</b><span>نسخه اصلی برای بررسی و ادغام</span></div><div class="stat"><b>1.545</b><span>نسخه ابزارمحور گزارش‌شده</span></div><div class="stat"><b>1.532</b><span>نسخه Market Structure گزارش‌شده</span></div><div class="stat"><b>18%</b><span>پیشرفت آماده‌سازی و مستندسازی</span></div></div>
+<div class="notice">وضعیت شفاف: سورس‌های واقعی هنوز در مخزن قرار نگرفته‌اند. فهرست قابلیت‌ها از سوابق گفت‌وگو استخراج شده و تا زمان ممیزی کد، «نیازمند تطبیق» محسوب می‌شود. هیچ تصویر ساختگی به‌عنوان اسکرین‌شات واقعی اندیکاتور معرفی نشده است.</div>
+<section><h3>ماژول‌ها و قابلیت‌های به‌یادمانده</h3><div class="features">
+<div class="feature"><strong>Market Structure</strong><small>ساختار بازار، لگ و Swing</small></div><div class="feature"><strong>BOS / CHoCH</strong><small>شکست و تغییر ساختار</small></div><div class="feature"><strong>Order Block</strong><small>محدوده‌های سفارش؛ نیازمند تطبیق</small></div><div class="feature"><strong>FVG</strong><small>Fair Value Gap</small></div>
+<div class="feature"><strong>Trendline</strong><small>رسم و امتداد تا شکست بدنه</small></div><div class="feature"><strong>Fibonacci</strong><small>سطوح داخلی و خارجی</small></div><div class="feature"><strong>Risk / Reward</strong><small>ابزار سنجش ریسک به ریوارد</small></div><div class="feature"><strong>EMA / ZigZag</strong><small>ابزارهای تحلیل و نمایش</small></div>
+<div class="feature"><strong>Rectangle / HLine</strong><small>ابزارهای ترسیمی</small></div><div class="feature"><strong>Leg Detection</strong><small>تشخیص لگ با تأیید فول‌بادی</small></div><div class="feature"><strong>Trading Levels</strong><small>ورود، حد ضرر و حد سود</small></div><div class="feature"><strong>Interactive Panel</strong><small>پنل قابل جابه‌جایی و کنترل ابزارها</small></div>
+</div></section>
+<section><h3>نقشه راه</h3><div class="cards">
+<div class="card"><span class="tag">مرحله 01</span><h4>دریافت و ممیزی سورس‌ها</h4><p>بررسی نسخه ترکیبی فعلی و دو نسخه پایه؛ استخراج توابع، ورودی‌ها، اشیا و وابستگی‌ها.</p></div>
+<div class="card"><span class="tag">مرحله 02</span><h4>یکپارچه‌سازی کنترل‌شده</h4><p>انتخاب نسخه پایه، جداسازی ماژول‌ها و رفع تداخل بدون حذف قابلیت‌های موجود.</p></div>
+<div class="card"><span class="tag">مرحله 03</span><h4>آزمون و انتشار</h4><p>کامپایل MT5، آزمون روندها و تایم‌فریم‌ها، ثبت تصاویر واقعی و انتشار نسخه پایدار.</p></div>
+</div><div class="progress"><i></i></div><small style="color:var(--muted)">پیشرفت فعلی مربوط به آماده‌سازی مخزن و مستندات است؛ نه تکمیل کدنویسی اندیکاتور.</small></section>
+<section><h3>حافظه و مستندات پروژه</h3><div class="cards">
+<a class="card" href="project-memory/PROJECT_VISION.md"><h4>هدف و چشم‌انداز</h4><p>چرایی ساخت، خروجی مطلوب و اصول غیرقابل مذاکره.</p></a>
+<a class="card" href="project-memory/FEATURES.md"><h4>فهرست قابلیت‌ها</h4><p>قابلیت‌های گزارش‌شده دو نسخه و وضعیت تأیید آن‌ها.</p></a>
+<a class="card" href="project-memory/TRADING_LOGIC.md"><h4>منطق معاملاتی</h4><p>قواعد ساختار بازار و سطوح فیبوناچی ثبت‌شده.</p></a>
+<a class="card" href="project-memory/ARCHITECTURE.md"><h4>معماری فنی</h4><p>ماژول‌ها، رویدادها و اصول جلوگیری از تداخل.</p></a>
+<a class="card" href="project-memory/ROADMAP.md"><h4>نقشه راه</h4><p>فازهای اجرایی از ممیزی تا انتشار.</p></a>
+<a class="card" href="project-memory/LESSONS_LEARNED.md"><h4>درس‌آموخته‌ها</h4><p>نکات مثبت و الگوهای قابل انتقال به پروژه‌های بعدی.</p></a>
+</div></section>
+<footer><span>OrderBlock Lab · Project Memory & Documentation</span><span>آخرین به‌روزرسانی: 2026-12-05</span></footer>
+</div></body></html>
